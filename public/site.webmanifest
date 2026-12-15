@@ -1,0 +1,17 @@
+{
+  "name": "MediaDown",
+  "short_name": "MediaDown",
+  "description": "Download supported public videos and images from seven social platforms.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f6fb",
+  "theme_color": "#6d4aff",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
